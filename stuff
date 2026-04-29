@@ -1,0 +1,68 @@
+ <div class="link-name">
+        <div class="hidden">
+         <ul class="link-list">
+            <li><a href="">Home</a></li>
+            <li><a href="">Search</a></li>
+            <li><a href="">TV</a></li>
+            <li><a href="">Movies</a></li>
+            <li><a href="">Sports</a></li>
+            <li><a href="">Sparks</a></li>
+            <li><a href="">Categories</a></li>
+            <li><a href="">My Space</a></li>
+        </ul>
+        </div>
+     </div>
+     /* 
+.login-box input{
+    width: 400px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+     padding-left: 20px;
+    font-size: 1.5rem;
+}
+.sub{
+    padding-right: 20px;
+    width: 100px;
+    height: 120px;
+    color: #ffffff;
+    background-color: black;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    border: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
+}
+.sub:hover{
+    background-color: rgba(230, 230, 230, 0.74);
+    color: black;
+    /* background-image: linear-gradient(92.7deg, #1492ff 0%, #0860c4 50%, #eb0066 100%); */
+
+  
+ /*
+.hero-section{
+    height: 1000px;
+    
+}
+
+.bg-hero-section{  
+    background-image: url(https://img10.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/7370/1772718647370-i);
+    background-position: right;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 1900px;    
+    box-shadow: 80px -90px 50px 50px black inset;
+    
+} 
+
+.hotstar-menu{
+    padding-left: 150px;
+    padding-top: 50px;
+}
+.new-hotstar{
+    color: white;
+    font-size: 1.5rem;
+} */
+    
